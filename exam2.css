@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+	font-family: "Poppins", sans-serif;
+}
+body {
+	background-color: #F7E9DC;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+/*header start*/
+.header {
+	width: 500px;
+	min-height: 100px;
+	background-color: #EC755D;
+	border-radius: 15px;
+	box-sizing: border-box;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0 30px 0 15px;
+}
+.my {
+	color: white;
+	font-size: 12px;
+}
+.m {
+	color: white;
+	font-size: 18px;
+	font-weight: 600;
+}
+.hlogo > .box1 {
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;
+	background-color: transparent;
+	border: solid 1px white;
+	z-index: 2;
+}
+.hlogo {
+	position: relative;
+}
+.hlogo > .box2 {
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;
+	background-color: black;
+	border: solid 1px black;
+	position: absolute;
+	top: 0;
+	left: 15px;
+}
+/*header end*/
+/*body start*/
+.barbody {
+	width: 500px;
+	min-height: 400px;
+	background-color: white;
+	padding: 5px 15px 15px 15px;
+	box-sizing: border-box;
+	border-radius: 15px;
+	margin: 20px 0 0 0;
+}
+
+span {
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.barchart {
+	height: 250px;
+	width: 100%;
+	display: grid;
+	grid-template: 100% / repeat(7, 1fr);
+	column-gap: 15px;
+	align-items: flex-end;
+	position: relative;
+	bottom: 0;
+}
+.bar1 {
+	height: 30%;
+	background-color: #EC755D;
+	border-radius: 5px;
+}
+.bar2 {
+	height: 70%;
+	background-color: #EC755D;
+	border-radius: 5px;
+}
+
+.bar3 {
+	height: 100%;
+	background-color: lightblue;
+	border-radius: 5px;
+}
+
+.bar4 {
+	height: 50%;
+	background-color: #EC755D;
+	border-radius: 5px;
+}
+
+.bar5 {
+	height: 40%;
+	background-color: #EC755D;
+	border-radius: 5px;
+}
+.bar6 {
+	height: 90%;
+	background-color: #EC755D;
+	border-radius: 5px;
+}
+.bar7 {
+	height: 40%;
+	background-color: #EC755D;
+	border-radius: 5px;
+}
+
+.footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+}
+.total_t {
+	font-size: 12px;
+	color: gray;
+}
+.total_money {
+	font-size: 24px;
+	font-weight: 600;
+	line-height: 0;
+}
+.percent {
+	font-size: 10px;
+	font-weight: 600;
+	line-height: 0;
+	line-height: 0;
+}
+.last_text {
+	font-size: 12px;
+	color: gray;
+}
+/*body end*/
